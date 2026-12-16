@@ -186,6 +186,16 @@ projects:
       Validate YAML/JSON against JSON Schema (drafts 2019-09 / 2020-12) — colored / JSON /
       JUnit output for quick checks or CI gates.
 
+  - component: tessera-tools
+    label: tessera-tools
+    group: libraries
+    url: /tessera-tools/current/
+    repo: alexmond/tessera-tools
+    tags: [CityJSON, GeoJSON, validation]
+    blurb: >-
+      Validate CityJSON and GeoJSON in Java — a port of <code>cjval</code> 0.10.0, surface and
+      solid geometry checks, and the Tessera format 0.3.0 check, with one command that runs them all.
+
   - component: spring-boot-playground
     label: Spring Boot Examples
     group: libraries

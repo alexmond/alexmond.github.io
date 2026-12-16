@@ -20,6 +20,7 @@
 * link:/spring-boot-admin-extensions/current/[Spring Boot Admin Extensions]
 * link:/jsupervisor/current/[JSupervisor]
 * link:/yj-schema-validator/current/[yj-schema-validator]
+* link:/tessera-tools/current/[tessera-tools]
 * link:/spring-boot-playground/current/[Spring Boot Examples]
 
 .Elsewhere
