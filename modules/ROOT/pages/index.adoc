@@ -104,6 +104,11 @@ Alex Mondshain <alex.mondshain@gmail.com>
     <span class="hub-card-desc">Validate YAML/JSON against JSON Schema (drafts 2019-09 / 2020-12) — colored / JSON / JUnit output for quick checks or CI gates.</span>
     <span class="hub-card-tags">cli · ci</span>
   </a>
+  <a class="hub-card" href="/tessera-tools/current/">
+    <span class="hub-card-name">tessera-tools</span>
+    <span class="hub-card-desc">Validate CityJSON and GeoJSON in Java — a port of <code>cjval</code> 0.10.0, surface and solid geometry checks, and the Tessera format 0.3.0 check, with one command that runs them all.</span>
+    <span class="hub-card-tags">CityJSON · GeoJSON · validation</span>
+  </a>
   <a class="hub-card" href="/spring-boot-playground/current/">
     <span class="hub-card-name">Spring Boot Examples</span>
     <span class="hub-card-desc">A hands-on hub of Spring Boot example projects — REST, security, JPA, OpenAPI, admin monitoring, and AI integrations.</span>
