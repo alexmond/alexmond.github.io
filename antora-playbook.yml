@@ -98,7 +98,7 @@ content:
       edit_url: false
     - url: https://github.com/alexmond/tessera-tools.git
       branches: []
-      tags: 0.1.0
+      tags: 0.2.0
       start_path: docs
       edit_url: false
     - url: https://github.com/alexmond/alexmskills.git
