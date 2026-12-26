@@ -194,7 +194,7 @@ projects:
     tags: [CityJSON, GeoJSON, validation]
     blurb: >-
       Validate CityJSON and GeoJSON in Java — a port of <code>cjval</code> 0.10.0, surface and
-      solid geometry checks, and the Tessera format 0.3.0 check, with one command that runs them all.
+      solid geometry checks, and the Tessera format check, with one command that runs them all.
 
   - component: spring-boot-playground
     label: Spring Boot Examples
